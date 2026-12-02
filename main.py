@@ -23,7 +23,7 @@ ENTRY = (
     "Keeper of the Final Hour: the title says the whole encounter in five "
     "words — this is the last fight, and time itself is the boss.\n"
     "Say it out loud and it lands like a bell: Batara Kala, Keeper of the "
-    "Final Hour.\n"
+    "Final Hour."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
